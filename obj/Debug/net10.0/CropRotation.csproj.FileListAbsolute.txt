@@ -1,0 +1,14 @@
+C:\Users\Zainabu\Csharp_Projects\CropRotation\bin\Debug\net10.0\CropRotation.exe
+C:\Users\Zainabu\Csharp_Projects\CropRotation\bin\Debug\net10.0\CropRotation.deps.json
+C:\Users\Zainabu\Csharp_Projects\CropRotation\bin\Debug\net10.0\CropRotation.runtimeconfig.json
+C:\Users\Zainabu\Csharp_Projects\CropRotation\bin\Debug\net10.0\CropRotation.dll
+C:\Users\Zainabu\Csharp_Projects\CropRotation\bin\Debug\net10.0\CropRotation.pdb
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.AssemblyInfoInputs.cache
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.AssemblyInfo.cs
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.csproj.CoreCompileInputs.cache
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.dll
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\refint\CropRotation.dll
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.pdb
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\CropRotation.genruntimeconfig.cache
+C:\Users\Zainabu\Csharp_Projects\CropRotation\obj\Debug\net10.0\ref\CropRotation.dll
